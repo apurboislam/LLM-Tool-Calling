@@ -1,4 +1,4 @@
-# tool-call-llm
+# LLM Tool Calling
 
 A minimal Node.js example of **LLM tool calling** (function calling) through [OpenRouter](https://openrouter.ai).
 
